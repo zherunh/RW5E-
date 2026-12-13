@@ -2,7 +2,7 @@
 
 **REDMI Watch 5 eSIM（`miwear.watch.o65m` / Vela 平台）固件修改工具 —— 单文件 Python 脚本**
 
-[![Language](https://img.shields.io/badge/language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![语言](https://img.shields.io/badge/language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](#环境要求)
 [![Device](https://img.shields.io/badge/device-REDMI%20Watch%205%20eSIM-red)](#仅支持-rw5-系列)
@@ -49,7 +49,7 @@
 
 - **完整性校验** —— 写盘后逐文件 CRC 比对，确保只改了该改的文件
 
-  > 另：一般字体由于字体文件过大问题一般无法压缩至固件，可通过https://github.com/giszhc/glyph-core的项目：[字域引擎](https://giszhc.github.io/glyph-core/#top)进行字体文件压缩后再压入固件（注：需要输出字体文件为ttf格式）
+  > 另：一般字体由于字体文件过大问题一般无法压缩至固件，可通过（https://github.com/giszhc/glyph-core）仓库项目：[字域引擎](https://giszhc.github.io/glyph-core/#top)进行字体文件压缩后再压入固件（注：需要输出字体文件为ttf格式）
 
 ---
 
