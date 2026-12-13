@@ -49,7 +49,7 @@
 
 - **完整性校验** —— 写盘后逐文件 CRC 比对，确保只改了该改的文件
 
-  > 另：一般字体由于字体文件过大问题一般无法压缩至固件，可通过（https://github.com/giszhc/glyph-core）仓库项目：[字域引擎](https://giszhc.github.io/glyph-core/#top)进行字体文件压缩后再压入固件（注：需要输出字体文件为ttf格式）
+  > 另：一般字体由于字体文件过大问题一般无法压缩至固件，可通过项目：[字域引擎](https://giszhc.github.io/glyph-core/#top)进行字体文件压缩后再压入固件（注：需要输出字体文件为ttf格式）
 
 ---
 
